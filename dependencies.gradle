@@ -1,26 +1,25 @@
 ext {
     // Android
     minSdkVersion = 19
-    targetSdkVersion = 29
+    targetSdkVersion = 36
     versionCode = 19
     versionName = "0.2.4"
-    androidCompileSdkVersion = 29
-    androidCoreVersion = '1.2.0'
-    androidAppCompatVersion = '1.1.0'
-    androidTestRunnerVersion = '1.2.0'
-    androidTestEspressoVersion = '3.2.0'
+    androidCompileSdkVersion = 36
+    androidCoreVersion = '1.12.0'
+    androidAppCompatVersion = '1.6.1'
+    androidTestRunnerVersion = '1.5.2'
+    androidTestEspressoVersion = '3.5.1'
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
     // Mockito
-    junitVersion = '4.12'
-    mockitoKotlinVersion = '2.2.0'
-    mockitoInlineVersion = '2.22.0'
+    junitVersion = '4.13.2'
+    mockitoKotlinVersion = '4.1.0'
 
     // Google Analytics
-    googleAnalyticsVersion = '17.2.3'
+    googleAnalyticsVersion = '21.6.2'
 
     //Amplitude
-    amplitudeVersion = '2.23.2'
+    amplitudeVersion = '2.40.3'
 
     // InstallReferrer
     installReferrerVersion = '2.2'
