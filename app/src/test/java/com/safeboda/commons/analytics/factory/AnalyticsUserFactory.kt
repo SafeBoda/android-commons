@@ -6,7 +6,7 @@ class AnalyticsUserFactory {
 
     companion object {
         fun providesAnalyticsUser(
-            id: Long = 1234,
+            id: String = "1234",
             phoneNumber: String = "+34666111222",
             firstName: String = "Kobe",
             email: String = "kobe@safeboda.com"
@@ -18,7 +18,7 @@ class AnalyticsUserFactory {
         )
     }
 
-    class FakeAnalyticsUser(id: Long, identifier: String, firstName: String, email: String) :
+    class FakeAnalyticsUser(id: String, identifier: String, firstName: String, email: String) :
         AnalyticsUser(
             id = id,
             identifier = identifier,
